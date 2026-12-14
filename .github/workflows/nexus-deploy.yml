@@ -23,10 +23,10 @@ jobs:
         
     - name: Create SSH User Account
       run: |
-        sudo useradd -m -s /bin/bash NexusAdmin
-        echo "NexusAdmin:Nexus@2024!" | sudo chpasswd
-        sudo usermod -aG sudo NexusAdmin
-        echo -e "\e[32m[SUCCESS] User NexusAdmin created successfully\e[0m"
+        sudo useradd -m -s /bin/bash Sinket
+        echo "Sinket:Admin@123" | sudo chpasswd
+        sudo usermod -aG sudo Sinket
+        echo -e "\e[32m[SUCCESS] User Sinket created successfully\e[0m"
         
     - name: Install & Configure Ngrok
       run: |
@@ -50,9 +50,9 @@ jobs:
         echo -e "\e[36mConnect using Termius:\e[0m"
         echo -e "\e[36mHost/IP     : $NGROK_HOST\e[0m"
         echo -e "\e[36mPort        : $NGROK_PORT\e[0m"
-        echo -e "\e[36mUsername    : NexusAdmin\e[0m"
-        echo -e "\e[36mPassword    : Nexus@2024!\e[0m"
-        echo -e "\e[36mSSH Command : ssh -p $NGROK_PORT NexusAdmin@$NGROK_HOST\e[0m"
+        echo -e "\e[36mUsername    : Sinket\e[0m"
+        echo -e "\e[36mPassword    : Admin@123\e[0m"
+        echo -e "\e[36mSSH Command : ssh -p $NGROK_PORT Sinket@$NGROK_HOST\e[0m"
         echo -e "\e[36m=====================================\e[0m"
         
     - name: Keep Alive
